@@ -1,3 +1,9 @@
+### MIUI 8-13、HyperOS
+
+在“开发者选项”中开启“USB调试（安全设置）”与“USB安装”。
+
+注：系统强制要求[设备联网并登录小米账号](https://web.vip.miui.com/page/info/mio/mio/detail?postId=11861586)（后续版本中增加了需插入 SIM 卡的校验机制）
+
 ### ColorOS 15-
 
 在“开发者选项”中关闭“权限监控”。
@@ -6,4 +12,7 @@
 
 OPPO 把开发者选项里的“禁止权限监控”改名并隐藏了，现在叫“禁用系统优化”（Disable system optimization），中文界面下不显示。
 
-需要临时切换系统语言为英文才能找到并开启。副作用是开启后部分系统界面会回退到原生安卓样式。
+具体步骤：
+
+1. 切换系统语言为English；
+2. 在“Developer options”中开启“Disable system optimization“（开启后部分系统界面会回退到原生安卓样式）。
