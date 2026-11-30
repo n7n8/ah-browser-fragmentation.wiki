@@ -1,8 +1,8 @@
-ColorOS 15-：
+### ColorOS 15-
 
 在“开发者选项”中关闭“权限监控”。
 
-ColorOS 16+：
+### ColorOS 16+
 
 OPPO 把开发者选项里的“禁止权限监控”改名并隐藏了，现在叫“禁用系统优化”（Disable system optimization），中文界面下不显示。
 
