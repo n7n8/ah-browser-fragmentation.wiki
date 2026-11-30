@@ -1,3 +1,17 @@
+### 🛑🛑🛑Shizuku 迁移指南🛑🛑🛑
+
+[RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)！！！
+
+建议使用以下分支项目↓
+
+- [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+- [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
+- [roro2239/Stellar](https://github.com/roro2239/Stellar)
+
+可以在[awesome-shizuku](https://github.com/timschneeb/awesome-shizuku/blob/master/README_cn.md)获取更多信息
+
+---
+
 ### MIUI 8-14、HyperOS
 
 在“开发者选项”中开启「USB调试（安全设置）」与「USB安装」。
