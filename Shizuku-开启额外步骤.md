@@ -10,7 +10,7 @@
 
 ### ColorOS 16+
 
-OPPO 把开发者选项里的“禁止权限监控”改名并隐藏了，现在叫“禁用系统优化”（Disable system optimization），中文界面下不显示。
+OPPO 把开发者选项里的[“禁止权限监控”改名并隐藏了](https://bbs.oneplus.com/thread/2146095767897505795)，现在叫“禁用系统优化”（Disable system optimization），中文界面下不显示。
 
 具体步骤：
 
