@@ -1,4 +1,4 @@
-### MIUI 8-13、HyperOS
+### MIUI 8-14、HyperOS
 
 在“开发者选项”中开启“USB调试（安全设置）”与“USB安装”。
 
